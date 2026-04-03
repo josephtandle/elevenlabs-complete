@@ -1,0 +1,11 @@
+name: elevenlabs-complete
+display_name: "ElevenLabs Complete"
+description: "Complete ElevenLabs MCP server. Generate speech, clone voices, dub videos, convert speech-to-speech, and manage audio projects — all from your AI assistant."
+tagline: "Stop manually generating voice audio for every project."
+version: 1
+runtime: typescript
+env:
+  - name: ELEVENLABS_API_KEY
+    description: ElevenLabs API key
+    required: true
+tags: [elevenlabs, text-to-speech, voice-cloning, audio, ai-voice, dubbing, automation]

@@ -1,0 +1,16 @@
+{
+  "name": "elevenlabs-complete",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "express": "^4.18.0",
+    "form-data": "^4.0.0",
+    "node-fetch": "^2.7.0",
+    "zod": "^3.22.0"
+  }
+}
